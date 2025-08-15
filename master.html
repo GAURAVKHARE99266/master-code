@@ -1,0 +1,988 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+    <main>
+          <div class="header">
+                <header  >
+                    <h1 style="position: fixed; width: 100%; background-color: orange;" > This is master html file</h1>
+                </header>  
+          </div >
+          <div class="navbar" style="position: fixed; width: 100%; margin-top: 40px;">
+            <a href="#defination">Definations</a><br>
+            <a href="#non_semantic and semantic"> Sem/Non-sem</a><br>
+            <a href="#text_element">Text element</a><br>
+            <a href="#list_type">list type</a><br>
+            <a href="#box_model">Border box</a><br>
+            <a href="#table">Table</a><br>
+            <a href="#form">Form</a><br>
+            <a href="#advance_css">Advance css</a><br>
+
+          </div>  
+            
+            
+        <div class="container">
+
+
+
+            <section style="margin-top: 100px;">
+            <div id="defination" >
+                <h2 style="box-sizing: border-box;; margin: -10px; margin-bottom: 10px; padding: 15px; text-align: center; background-color: orange;">Description</h2>
+                <P>Html 1 - publish in market in 1993 This is a first version of html it have typical elements,links,paragraphs and headings</P>
+                <P>Html 2 - publish in market in 1995 This is second version of html works only ground level and web development</P>
+                <P>Html 3 - publish in market in 1997 This is a third version of html it have some additional features are tables and forms</P>
+                <P>Html 4 - publish in market in 1999 This is a fourth version of html it is widely adopted version because we can add CSS and javascript sheet from 1999</P>
+                <P>Html 5 - publish in market in 2014 This is a fifth version of html it is the standard version where adds multimedia tags, semantic tags along with APIs</P>
+                <br>
+                <details>
+                <summary>Define HTML</summary>
+                <p>HTML stands for hypertext markup langurage that helps to build the structure of our website </p>
+                </details>
+
+                <details>
+                <summary> Define Css</summary>
+                <p> Css stands for cascading style sheet and used for provide the style, lyaouts for our html file</p>
+                </details>
+
+                <details>
+                <summary> Define Javascript</summary>
+                <p> java script is dynamically typed laguage that works on both side client side and server side </p>
+                </details>
+                <br>
+                <code>
+                    < details>
+                    < summary>click to extend details< /summary>
+                    < p>content inside this tag are hidden as default but, when click to "summary content" then show this content < /p>
+                    < br >
+                    
+                < /details >
+                </code>
+                
+            </div>
+            </section>
+
+
+
+
+            <section id="non_semantic and semantic" style="height: 680px;">
+                <h2 style="box-sizing: border-box;; margin: -10px; margin-bottom: 10px; padding: 15px; text-align: center; background-color: orange;">Semantic tags/Non semantic tags</h2>
+                <h4 style=""> Semantic tags and Non-semantic tags</h4>
+                <!-- semantic tags -->
+                 <div style="height: 78%; width: 99%;border: 2px solid ; padding: 0.5%;">
+                 <div style="width: 48%; height: 400px; float: left;">
+                        <div style="border: 2px solid grey; width:99%; height: 20%; text-align: center; align-self: center;">< Header > </div>
+                        <div style="border: 2px solid grey; width:99%; height: 20%; margin-top: 0.5%; margin-bottom:2px ; text-align: center;"> < Nav > </div>
+                        <div style="border: 2px solid grey; width:20%; height: 72%; margin-top: 0.5%; float: left; margin-left:0.2%;">< aside ></div>
+                        <div style="border: 2px solid grey; width:99%; height: 73%; margin-top: 0.5%; ;"> 
+                <div style="border: 2px solid grey; width:79%; height: 98%; margin-top: 0.5%; float: right; text-align: center; margin-right: 0.5%;">< main >
+                    <div style="border: 2px solid grey; width:97%; height: 70%; margin-top: 0.5%;margin:1%">
+                              <div style="border: 2px solid grey; width:97%; height: 47%; margin-top: 0.5%;margin:1%">< figure ></div>
+                              <div style="border: 2px solid grey; width:97%; height: 47%; margin-top: 0.5%;margin:1%">< p ></div>
+                    </div>
+                    <div style="border: 2px solid grey; width:97%; height: 20%; margin-top: 0.5%;margin:1% ">< footer ></div>
+                    </div>
+                     
+            </div>
+            </div>
+                <div style="width: 48%; height: 400px; float: right;">
+            <div style="border: 2px solid grey; width:99%; height: 20%; text-align: center; align-self: center;">< div > </div>
+            <div style="border: 2px solid grey; width:99%; height: 20%; margin-top: 0.5%; margin-bottom:2px ; text-align: center;"> < div > </div>
+            <div style="border: 2px solid grey; width:20%; height: 72%; margin-top: 0.5%; float: left; margin-left:0.2%; ">< div ></aside></div>
+            <div style="border: 2px solid grey; width:99%; height: 73%; margin-top: 0.5%; ;"> 
+                <div style="border: 2px solid grey; width:79%; height: 98%; margin-top: 0.5%; float: right; text-align: center; margin-right: 0.5%;">< div >
+                    <div style="border: 2px solid grey; width:97%; height: 70%; margin-top: 0.5%;margin:1%">
+                        <div style="border: 2px solid grey; width:97%; height: 47%; margin-top: 0.5%;margin:1%">< div ></div>
+                        <div style="border: 2px solid grey; width:97%; height: 47%; margin-top: 0.5%;margin:1%">< div ></div>
+                    </div>
+                    <div style="border: 2px solid grey; width:97%; height: 20%; margin-top: 0.5%;margin:1% ">< div ></div>
+                </div>
+                     
+            </div>
+            </div>
+            </div>
+            <br>
+
+            <code>
+                < div>
+                 < div ">
+            < div >< Header > < /div>
+            < div > < Nav > < /div>
+            < div >< aside >< /div>
+            < div > 
+                < div >< main >
+                    < div >
+                        < div >< figure >< /div>
+                        < div >< p >< /div>
+                    </ div>
+                    < div >< div >< /div>
+                < /div>
+            </code>
+
+           
+            </section>
+        
+          
+            <section id="text_element">
+            <div class="Head_tags"> 
+                <h2 style="margin-top: -10px;">Text Element</h2>
+                <p> These tags describe the size of heading</p>
+
+                <h1> h1 > used for Main Heading</h1>
+                <h2 style="all:unset; font-size: 20px; font-weight: bold;"> h2 > used for Main sub Heading</h2><br>
+                <h3 style="all:unset; font-size: 18px; font-weight: bold;"> h3 > used for section Heading </h3>
+                <h4> h4 > used for sub section Heading</h4>
+                <h5> h5 > used for small Heading</h5>
+                <h6> h6 > used for Unique Text</h6>
+
+            </div>
+            <div>
+                
+                <b> b > used for bold text</b>
+                <br>
+                <i> i > used for italic text</i>
+                <br>
+                <hr> hr > used for horizontal line
+                <br>
+
+            </div>
+            </section>
+
+            <section id="list_type">
+                <h2 style="margin-top: -10px;">List type</h2>
+            <div class="list_tangs">
+                <div style="border: 2px solid gray; padding: 20px;">
+                <h3 >Unordered list</h3>
+                <br>
+                <p style="color:rgb(221, 70, 11)"> ul > used for unordered list </p>
+                <p style="color:rgb(221, 70, 11)"> li > used for list items </p>
+                <br>
+                <ul>
+                    <li>list item 1</li>
+                       <ul> 
+                           <li style="margin-left: 20px;"> for nested item 1</li>
+                           <li style="margin-left: 20px;"> for nested item 2</li>
+                       </ul>
+                    <li>list item 2</li>
+                    <li>list item 3</li>   
+                </ul>
+                <br>
+                <p><b> For remove the bullet points provide "type = none" inside ul tag</b></p>
+                <br>
+
+                
+                <ul type="none">
+                    <li> list item 1</li>
+                    <li> list item 2</li>
+                    <li> list item 3</li>
+                </ul>
+                <br>
+                </div>
+                   
+
+                <div style="border: 2px solid gray; padding: 40px;">
+                <h3 > Ordered list</h3>
+                <br>
+                <p> ol > used for ordered list</p>
+                <br>
+                <p><b> By default number formate</b></p>
+                <br>
+                <ol>
+                    <li> ordered item </li>
+                    <li> ordered item </li>
+                    
+                </ol>
+                <br>
+
+                <p><b> For providing the roman formate you can change inside "ol" tags "type = i"</b></p>
+                <br>
+                <ol type="i">
+                    <li> ordered item 1 </li>
+                    <li> ordered item 2 </li>
+                </ol>
+                <br>
+                <p> <b>For providing the alphabet formate you can change with inside "ol" tags "type = A"</b></p>
+                <br>
+                <ol type="A"> 
+                    <li> ordered item 1</li>
+                    <li> ordered item 2</li>
+                </ol>
+                <br>
+                <p> p > used for paragraph </p>
+
+                </div>
+                 
+                <div style="border: 2px solid gray; padding: 40px;">
+
+                      <p>This is define the superscript <sup> superscript </sup> </p>
+                      <p>This is define the subscript <sub > subscript </sub> </p>
+                </div>
+
+                <code>
+                    ul ordered list <br>
+                    < ul>< li > list item 1 < /li>< li> list item 2< /li>< /ul><br>
+                    <br>
+                    ol ordered list <br>
+                    < ol>< li > list item 1< /li>< li> list item 2< /li>< /ol>
+                </code>
+                </div>
+
+
+            
+            </section>
+
+
+
+            <section id="box_model" >
+                <div >
+                    <h2 style="margin-top: -10px;">Border box</h2>
+                    <div style="height: 400px; width: 49%; border: 2px solid gray; margin: 10px; margin-top: 10px; justify-items: center; float:left; padding: 15px;">
+                        <h3>Border box components</h3>
+
+                        <div class="Box_margin" style=" background: linear-gradient(rgb(79, 146, 28),skyblue); height: 60%; width: 60%; margin-top: 15px;padding: 3px; "><b>Margin</b>
+                            <div class="Box_border"style=" background: linear-gradient(brown, orange);  height: 59%; width: 59%; margin: 30px; margin-left: 40px; padding: 3px;"><b>Border</b>
+                                <div class="Box_padding" style=" background: linear-gradient(rgb(163, 229, 8), lightblue); height: 57%; width: 57%; margin: 5px; margin-left: 13px; padding: 3px;"><b>Padding</b>
+                                    <div class="Box_content" style=" background: linear-gradient(yellow,blue); height: 55%; width: 55%; margin: 5px; margin-left: 18px; padding: 3px;"><b>content</b></div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                    </div>
+                    <div style="height: 400px; width: 95%; border: 2px solid gray; margin: 10px; margin-top: 20px; justify-items: center; padding: 15px; padding-top: 10px; font-size: 12px;" >
+                        <span><b>Margin: </b> margin is space between the parent container and child container </span>
+                        <br>
+                        <br>
+                        <span><b>Border: </b> Border is out line between the contant from outer container that separate the padding and margin</span>
+                        <br>
+                        <br>
+                        <span><b>Padding: </b> Padding is the space between the contant and border</span>
+                        <br>
+                        <br>
+                        <span><b>Content: </b> Something that contain insight / some important information</span>
+                        <br>
+                        <br>
+                        <br>
+                         <code >
+                        div {<br>
+                            Margin: 10px;<br>
+                            border: 2px solid gray;<br>
+                            padding: 5px;<br>
+                        }
+                        </code>
+
+
+                    </div>
+                   
+
+                    <div  class="border_type" style="height: 400px; width: 49%; border: 2px solid gray; margin: 10px; margin-top: 10px; justify-items: center; float:left; ">
+                        <h3> Types of border</h3>
+                        <div style="display:flex; flex-wrap: wrap; margin-top: 50px;">
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border: 2px solid black">solid</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border: 2px dashed black">dashed</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border: 2px dotted black">dotted</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border: 2px double black">double</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border-style: groove; border-width: 5px;border-color: #4CAF50;">groove</div>  
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 12px; inset-border: background-color: #f0f0f0; border: 2px solid #ccc; box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);">inset</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 10px; border: 5px ridge black; padding: 10px;">ridge</div>
+                        <div style="height: 50%; width: 18%; margin: 10px; padding: 12px; border: 2px outset black">outset</div>
+                        </div>
+                    
+                        
+                    </div>
+                    <div style="height: 400px; width: 95%; border: 2px solid gray; margin: 10px; margin-top: 20px; justify-items: center; padding: 15px; padding-top: 60px;" >
+
+                        <code>
+                            #Box_model .border_type div{ <br>
+                                height: 90px;<br>
+                                width: 90px;<br>
+                                margin: 10px;<br>
+                            }<br>
+                            #Box_model .border_type div{<br>
+                                border: 2px solid black;<br>
+                            }<br>
+                            
+                            #Box_model .border_type div{<br>
+                                border: 2px dashed black;<br>
+                            }<br>
+                            
+                            #Box_model .border_type div{<br>
+                                border: 2px dotted black;<br>
+                            }<br>
+                            
+                            
+
+                        </code>
+                    </div>
+
+                </div>
+            </section>
+
+
+
+            <hr>
+            <!-- <section id="table" >
+            <div>
+
+                <h2>Table</h2>
+            <div style="border: 2px solid gray; height: 92%; width: 99%; ">
+
+                <div id="normal_table" style="width: 50%; height: 100%; float:left; padding-top: 10px; padding-left: 10px;   border: 2px solid gray;">
+                
+                <h3 style="width: 98%;">Basic table</h3>
+                <br>
+                <p> thead > tag used for provide header to the table <br> tr > tag used for provide the table data conatainer used for row 
+                    <br> th > tag used for provide data to the header row <br> td > tag used for provide the data inside the every row </p><br>
+                <table>
+                    <thead>
+                        <tr>
+                           <th>Education</th>
+                           <th>Institute </th>
+                           <th>Percentage</th>
+                           <th>Completion Year</th>
+                        </tr>
+                    </thead>    
+                    <tbody>
+                        <tr>
+                            <td> MCA</td>
+                            <td> ITM University</td>
+                            <td> 7.2 CGPA</td>
+                            <td> 2025</td>
+                        </tr>
+                        <tr>
+                            <td>Bsc(CS)</td>
+                            <td>Jiwaji University</td>
+                            <td>62%</td>
+                            <td>2022</td>
+                        </tr>
+                        <tr>
+                            <td>12th</td>
+                            <td>NCA H.S school</td>
+                            <td>76%</td>
+                            <td>2019</td>
+                        </tr>
+                        <tr>
+                            <td>10th</td>
+                            <td>KG Children</td>
+                            <td>81%</td>
+                            <td>2017</td>
+                        </tr>
+                    </tbody>
+                    </div>
+                </table>  
+                <br> 
+                
+
+                        <code>
+                    < table>
+                    < thead>
+                        < tr>
+                           < th>Education</th>
+                           < th>Institute </th>
+                           < th>Percentage</th>
+                           < th>Completion Year</th>
+                        < /tr>
+                    < /thead>  
+                    <br>  
+                    < tbody>
+                        < tr>
+                            < td> MCA</td>
+                            < td> ITM University</td>
+                            < td> 7.2 CGPA</td>
+                            < td> 2025</td>
+                        < /tr>
+                        <br>
+                        < tr>
+                            < td>Bsc(CS)</td>
+                            < td>Jiwaji University</td>
+                            < td>62%</td>
+                            < td>2022</td>
+                        < /tr>
+                        <br>
+                        < tr >
+                            < td>12th</td>
+                            < td>NCA H.S school</td>
+                            < td>76%</td>
+                            < td>2019</td>
+                        < /tr>
+                        <br>
+                        < tr >
+                            < td>10th</td>
+                            < td>KG Children</td>
+                            < td>81%</td>
+                            < td>2017</td>
+                        < /tr>
+
+                    < /tbody>
+                    
+                    
+                < /table>
+                </code>
+                <br>
+                <br>
+
+            </div>
+                
+                <div id="advance_table" style="width: 100%; height: 100%; border: 1px solid gray; padding: 20px; padding-top: 10px; border: 1px solid gray; padding-left: 51%;">
+                <h3>Advanced table</h3>
+                <br>
+                <table style="padding-left: 10px;">
+                    
+                    <thead>
+                        <tr>    
+                            <th colspan="6"> sesional Fruits</th>                    
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th colspan="2"> winter session</th>
+                            <th colspan="2"> summer session</th>
+                            <th colspan="2"> Rainy session</th>
+                        </tr>
+                        <tr>
+                            <td>A</td>
+                            <td>B</td>
+                            <td>C</td>
+                            <td>D</td>
+                            <td>E</td>
+                            <td>F</td>
+                        </tr>
+                        <tr>
+                            <td>G</td>
+                            <td>H</td>
+                            <td>I</td>
+                            <td>J</td>
+                            <td>K</td>
+                            <td>L</td>
+                        </tr>
+                        <tr>
+                            <td>M</td>
+                            <td>N</td>
+                            <td>O</td>
+                            <td>P</td>
+                            <td>Q</td>
+                            <td>R</td>
+                        </tr>
+                    </tbody>
+                    <tbottom>
+                        <tr>
+                            <th colspan="4">Total fruits</th>
+                            <th colspan="2">sum</th>
+                        </tr>
+                    </tbottom>
+                </table>
+                
+            
+
+                <br>
+
+                <code style="padding-left: 30px;">
+                    < thead><br>
+                        < tr > <br>   
+                            < th colspan="6"> sesional Fruits< /th>   <br>                 
+                        < /tr><br>
+                    < /thead><br>
+                    < tbody><br>
+                        < tr><br>
+                            < th colspan="2"> winter session< /th><br>
+                        < /tr><br>
+                    < tbody>        
+                </code>
+                </div>
+
+
+            </div>
+            </section> -->
+
+            <section id="table">
+    <h2 style="margin-top: -20px;">Table</h2>
+
+    <div class="table-container">
+
+        <!-- Basic Table -->
+        <div id="normal_table" class="table-box">
+            <h3>Basic table</h3>
+            <p>
+                <code>&lt;thead&gt;</code> – provides the header to the table <br>
+                <code>&lt;tr&gt;</code> – table row container <br>
+                <code>&lt;th&gt;</code> – header cell <br>
+                <code>&lt;td&gt;</code> – data cell
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Education</th>
+                        <th>Institute</th>
+                        <th>Percentage</th>
+                        <th>Completion Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MCA</td>
+                        <td>ITM University</td>
+                        <td>7.2 CGPA</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>B.Sc (CS)</td>
+                        <td>Jiwaji University</td>
+                        <td>62%</td>
+                        <td>2022</td>
+                    </tr>
+                    <tr>
+                        <td>12th</td>
+                        <td>NCA H.S School</td>
+                        <td>76%</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>10th</td>
+                        <td>KG Children</td>
+                        <td>81%</td>
+                        <td>2017</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <br>
+                 <code >
+                    < table>
+                    < thead>
+                        < tr>
+                           < th>Education</th>
+                           < th>Institute </th>
+                           < th>Percentage</th>
+                           < th>Completion Year</th>
+                        < /tr>
+                    < /thead>  
+                    <br>  
+                    < tbody>
+                        < tr>
+                            < td> MCA</td>
+                            < td> ITM University</td>
+                            < td> 7.2 CGPA</td>
+                            < td> 2025</td>
+                        < /tr>
+                        <br>
+                        < tr>
+                            < td>Bsc(CS)</td>
+                            < td>Jiwaji University</td>
+                            < td>62%</td>
+                            < td>2022</td>
+                        < /tr>
+                        <br>
+                        < tr >
+                            < td>12th</td>
+                            < td>NCA H.S school</td>
+                            < td>76%</td>
+                            < td>2019</td>
+                        < /tr>
+                        <br>
+                        < tr >
+                            < td>10th</td>
+                            < td>KG Children</td>
+                            < td>81%</td>
+                            < td>2017</td>
+                        < /tr>
+
+                    < /tbody>
+                    
+                    
+                < /table>
+                </code>
+        </div>
+
+        <!-- Advanced Table -->
+        <div id="advance_table" class="table-box">
+            <h3>Advanced table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="6">Seasonal Fruits</th>
+                    </tr>
+                    <tr>
+                        <th colspan="2">Winter</th>
+                        <th colspan="2">Summer</th>
+                        <th colspan="2">Rainy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A</td><td>B</td>
+                        <td>C</td><td>D</td>
+                        <td>E</td><td>F</td>
+                    </tr>
+                    <tr>
+                        <td>G</td><td>H</td>
+                        <td>I</td><td>J</td>
+                        <td>K</td><td>L</td>
+                    </tr>
+                    <tr>
+                        <td>M</td><td>N</td>
+                        <td>O</td><td>P</td>
+                        <td>Q</td><td>R</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="4">Total Fruits</th>
+                        <th colspan="2">Sum</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        <br>
+        <code>
+                    < thead><br>
+                        < tr > <br>   
+                            < th colspan="6"> sesional Fruits< /th>   <br>                 
+                        < /tr><br>
+                    < /thead><br>
+                    < tbody><br>
+                        < tr><br>
+                            < th colspan="2"> winter session< /th><br>
+                        < /tr><br>
+                    < tbody>        
+         </code>
+
+    </div>
+</section>
+
+            <section id="form">
+            <div>
+                <hr>
+                <h2 style="margin-top: -12px;">Form</h2>
+
+                <form id="form">
+                    <p> Name: <input type="text" id="name" name="name" placeholder="Enter your full name"> </p>
+
+                    <p> Password: <input type="password" id="password" name="password" placeholder="Enter a strong password"> </p>
+
+                    <p> DOB: <input type="date" id="DOB" name="DOB"> </p>
+
+                    <legend>Gender</legend>
+                    <p> 
+                        Male: <input type="radio" id="male" name="gender"> 
+                        Female: <input type="radio" id="female" name="gender">
+                    </p>
+                    <p> Phone No. <input type="tel" id="phone" name="phone" placeholder="91+ 9876543210"> </p>
+
+                    <p> email: <input type="email" id="email" name="email" placeholder="Enter your G-mail id"> </p>
+                    <p> Address: <textarea name="address" id="address" cols="50" rows="8" placeholder="Enter ypur permanent address"></textarea> </p>
+                    <p> Pinconde: <input type="number" id="Pincode" name="Pincode"> </p>                   
+                    <h4>payment mode</h4>
+
+                    <p> phone Pay: <input type="radio" id="Phonepay" name="payment"> 
+                        G-pay: <input type="radio" id="Gpay" name="payment"> 
+                        Paytm: <input type="radio" id="Paytm" name="payment"> 
+                    </p>
+                    <p> UPI ID <input type="string" id="UPI" name="UPI"> </p>
+
+                    <p>Card Cvv <input type="number" name="cvv" id="cvv" placeholder="Enter your card number"> </p>
+                    <p>
+                        <select name="Bank_name" id="Bank_name" >
+                            <option value="">Select Bank name</option>
+                            <option value="SBI">SBI</option>
+                            <option value="Centrel">Centrel Bank</option>
+                            <option value="HDFC">HDFC</option>
+                            <option value="ICICI">ICICI</option>
+                            <option value="PNB">PNB</option>
+                            <option value="KOTAK">KOTAK</option>
+                        </select>
+                    </p>
+                    <p> Attach bank statement<input type="file" id="file" name="file"> </p>
+                </form>
+ 
+
+
+                    <div class="form_code" style="border: 2px solid gray; padding: 20px; width: 98%; margin: 1%;">
+                    <code>
+                         < p> Name: < input type="text" id="name" name="name" placeholder="Enter your full name">< p>
+                         <br>
+
+                    < p> Password: < input type="password" id="password" name="password" placeholder="Enter a strong password"> < /p>
+                    <br>
+
+                    < p> DOB: < input type="date" id="DOB" name="DOB"> < /p>
+                    <br>
+
+                    < legend>Gender</ legend>
+                    <br>
+                    < p> 
+                        Male: < input type="radio" id="male" name="gender"> 
+                        Female: < input type="radio" id="female" name="gender">
+                    < /p>
+                    <br>
+
+                    < p> email: < input type="email" id="email" name="email" placeholder="Enter your G-mail id"> < /p>
+                    <br>
+                    < p> Address: < textarea name="address" id="address" cols="50" rows="8" placeholder="Enter ypur permanent address">< /textarea> < /p>
+                    <br>
+                    < p> Pinconde: < input type="number" id="Pincode" name="Pincode"> < /p>    
+                    <br>               
+                    < h4>payment mode< /h4>
+                    <br>
+
+                    < p> phone Pay: < input type="radio" id="Phonepay" name="payment"> 
+                        G-pay: < input type="radio" id="Gpay" name="payment"> 
+                        Paytm: < input type="radio" id="Paytm" name="payment"> 
+                    < /p>
+                    <br>
+                    < p> UPI ID < input type="string" id="UPI" name="UPI"> < /p>
+                    <br>
+
+                    < p>Card Cvv < input type="number" name="cvv" id="cvv" placeholder="Enter your card number"> < /p>
+                    <br>
+                    < p>
+                        < select name="Bank_name" id="Bank_name" >
+                        <br>
+                            < option value="">Select Bank name< /option>
+                            <br>
+                            < option value="SBI">SBI< /option>
+                            <br>
+                            <  option value="Centrel">Centrel Bank< /option>
+                            <br>
+                            < option value="HDFC">HDFC< /option>
+                            <br>
+                            < option value="ICICI">ICICI< /option>
+                            <br>
+                            < option value="PNB">PNB< /option>
+                            <br>
+                            < option value="KOTAK">KOTAK< /option>
+                        < /select>
+                    < /p>
+                    < p> Attach bank statement< input type="file" id="file" name="file"> < /p>
+                    </code>
+                    </div>
+
+                </form>
+            </div>
+            <hr>
+            </section>
+
+
+
+            <section style="height: 1000px;">
+                <div style="height: 45%; width: 99%; border: 2px solid gray;">
+            <div style="height: 100%; width: 50%; border: 2px solid gray; float: left; padding-left: 15px; padding-right:15px ; padding-top: 15px;">
+                     <h3>Multimedia Tags/anchor tag </h3><br>
+                     <h4>External link – Goes to another website</h4>
+                     <a href="https://example.com" style="color: red;">Visit Example</a><br><br>
+                     <h4>Internal link – Navigates within the same website</h4>
+                     <a href="/about.html" style="color:aqua">About Us</a><br><br>
+                     <h4>Anchor link – Jumps to a specific section of a page</h4>
+                     <a href="#section1">Go to Section 1</a><br><br>
+                     <h4>Email link – Opens the user’s email client</h4>
+                     <a href="mailto:someone@example.com" style="color:#4CAF50">Email Us</a><br><br>
+                     <h4>Phone link – Makes a call on mobile devices</h4>
+                     <a href="tel:+911234567890" style="color:orange">Call Us</a><br><br>
+                          
+            </div>
+
+            <div style="height: 45%; width:99%; padding-left: 52%; padding-top: 3%;">
+            <code>
+                      < a href="https://example.com" style="color: red;">Visit Example< /a><br><br>
+                      < a href="/about.html" style="color:aqua">About Us< /a><br><br>
+                      < a href="#section1">Go to Section 1< /a><br><br>              
+                      < a href="mailto:someone@example.com" style="color:#4CAF50">Email Us< /a><br><br>
+                      < a href="tel:+911234567890" style="color:orange">Call Us< /a><br><br>
+   
+                 
+
+            </code>
+            </div>
+
+            </div>
+
+
+
+
+               <div style="height: 45%; width: 99%; border: 2px solid gray; margin-top: 25px;">
+            <div style="height: 100%; width: 50%; border: 2px solid gray; float: left; padding-left: 15px; padding-right:15px ; padding-top: 15px;">
+               <h3>Buttons</h3><br>
+               <button style="background-color: white; color: black; border: 1px solid black;"> Primary button</button>
+               <button style="background-color: gray;"> secondry button</button>
+               <button style="background-color: green;"> success button</button>
+               <button style="background-color: orange;"> warning button</button>
+               <button style="background-color: red;"> Danger button</button>
+               <button style="background-color: lightskyblue;"> Info button</button>
+
+            </div>
+
+            <div style="height: 60%; width:99%; padding-left: 52%; padding-top: 3%;">
+            <code>
+               < button> Primary button< /button><br>
+               < button style="background-color: gray;"> secondry button < /button><br><br>
+               < button style="background-color: green;"> success button < /button><br><br>
+               < button style="background-color: orange;"> warning button< /button><br><br>
+               < button style="background-color: red;"> Danger button< /button><br><br>
+               < button style="background-color: lightskyblue;"> Info button< /button><br><br>
+               button:hover{<br>
+               background-color: #ff8533; <br>
+               transform: scale(1.02);   <br>  
+               box-shadow: 0 4px 15px rgba(0,0,0,0.3); <br>
+               }
+
+            </code>
+            </div>
+
+            </div>
+            </section>
+
+
+
+
+            <hr>
+            <section id="advance_css" style="height: px;">
+                <h2 style="margin-top: -10px;">Layout & Adv.css</h2>
+            <div>
+                <h3>Css Layout </h3>
+                <div style="margin: 20px;">
+                <h4>Flex box layouts</h4>
+                <ul>
+                    <b>Flex item alignments</b>
+                    <li>flex-direction</li>
+                    <li>display-flex</li>
+                    <li>center</li>
+                    <li> left </li>
+                    <li> Right</li>
+
+                </ul>
+                <p>< p>For align items - < /p> used  </p>
+                <p>< p>For text align - < /p> used </p>
+
+                <br>
+                <h4> Responsiveness</h4><p> It is most compulsory because user use our 
+                    website/app in different devices so responsiveness helps to proper layout/work in different devices
+                    <br> and new folded devices rises the difficulties </p>
+                </div>
+                
+            </div>
+            
+
+
+
+            
+            
+                <div>
+                    <h3>Advanced css</h3>
+                    <ul>
+                        <li id="hover_me">hover me</li>
+                        <li id="rotating">Rotating</li>
+                        <li id="bouncing">Bouncing</li>
+                        <li id="scale">scale</li>
+                        <li id="linear_gradient">linear-gradient</li>
+                        <li id="Radial_gradient">Radial-gradient</li>
+                        <li id="animation_gradient">animation-gradient</li>
+                    </ul>
+                    <br>
+                    <br>
+                    <br>
+                    <code>
+                        < li id="hover_me">hover me< /li>
+                        < li id="rotating">Rotating< /li>
+                        < li id="bouncing">Bouncing< /li>
+                        < li id="scale">scale< /li>
+                        < li id="linear_gradient">linear-gradient< /li>
+                        < li id="Radial_gradient">Radial-gradient< /li>
+                        < li id="animation_gradient">animation-gradient< /li>
+                        <br>
+                        <br>
+                        #hover_me:hover {
+                          background: #2ecc71;
+                          transform: scale(1.1);
+                        }<br>
+                        #rotating {
+   background: #9b59b6;
+  animation: rotateMe 2s linear infinite;
+ }
+@keyframes rotateMe {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}<br>
+#bouncing {
+  background: #e74c3c;
+  animation: bounceMe 0.8s ease-in-out infinite alternate;
+}
+@keyframes bounceMe {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-15px); }
+} 
+               
+
+                    </code>
+                </div>
+
+                <div  >
+                    <ul id="shadow_effects" >
+                        <li id="small_shadow">small_shadow</li>
+                        <li id="medium_shadow">medium_shadow</li>
+                        <li id="large_shadow">large_shadow</li>
+                        <li id="colored_shadow">colored_shadow</li>
+                        <li id="inset_shadow">inset_shadow</li>
+                        <li id="multiple_shadow">multiple_shadow</li>
+                        
+                    </ul>
+                    <br>
+                    <br>
+                    <code>
+                        < li id="small_shadow">small_shadow< /li>
+                        < li id="medium_shadow">medium_shadow< /li>
+                        < li id="large_shadow">large_shadow< /li>
+                        < li id="colored_shadow">colored_shadow< /li>
+                        < li id="inset_shadow">inset_shadow< /li>
+                        < li id="multiple_shadow">multiple_shadow< /li>
+                        <br>
+                        <br>
+                        #advance_css li{
+                        list-style: none;
+                        margin: 10px 0;
+                        padding: 8px 16px;
+                        font-size: 12px;
+                        font-family: sans-serif;
+                        display: inline-block;
+                        cursor: pointer;
+                        color: black;
+                        margin: 10px;
+  
+                        }<br>
+                        <br>
+                        /* 1. Small shadow */
+                        #small_shadow {
+                           box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+                           color: black;
+                         }<br>
+
+                        /* 2. Medium shadow */
+                        #medium_shadow {
+                        box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+                        }<br>
+
+                        /* 3. Large shadow */
+                        #large_shadow {
+                        box-shadow: 8px 8px 16px rgba(0,0,0,0.4);
+                        }<br>
+
+                       /* 4. Colored shadow */
+                       #colored_shadow {
+                       box-shadow: 4px 4px 10px rgba(255, 0, 0, 0.5); /* Red shadow */
+                       }<br>
+
+                    </code>
+                </div>
+            </section>
+
+
+
+            
+
+        </div>
+    </main>
+    
+</body>
+</html>

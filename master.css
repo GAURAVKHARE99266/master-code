@@ -1,0 +1,375 @@
+/* Reset default browser spacing and use border-box model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Ensures borders/padding are included in box dimensions */ 
+}
+
+/* Header styling: orange background, centered text */
+.header header {
+  background-color: orange;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 1.8rem;
+  color: white;
+}
+h2{
+    box-sizing: border-box;
+    margin: -10px;
+    margin-bottom: 10px; 
+    padding: 15px; 
+    text-align: center; 
+    background: linear-gradient(orange,red);
+}
+h3{
+    color:rgb(221, 70, 11);
+    background: linear-gradient(blue, aqua) ; 
+    color:white;
+    box-sizing: border-box; 
+    padding: 5px; 
+    border:1px solid black;
+    width: 100%;
+}
+
+/* Navbar styling: orange background, horizontally centered links */
+.navbar {
+  background: linear-gradient(orange,red);
+  display: flex;
+  justify-content: center; /* Center links horizontally */ 
+  padding: 5px 0;
+  position: sticky;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.navbar a:hover {
+  background-color: #ffb84d; /* Hover highlight */
+}
+
+/* General section container: centered within page */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;  /* Centers block and adds vertical spacing */
+}
+
+section{
+     box-sizing: border-box;
+     border: 4px solid orange;
+     border-radius: 10px;
+     padding: 10px;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+     margin: 25px;
+}
+section #defination p{
+    border: 2px solid orangered;
+    padding: 3px;
+    margin: 2px;
+    background-color: rgb(137, 239, 248);
+    border-radius: 5px;
+}
+#list_type div{
+   
+    margin: 10px;
+    padding: 25px;
+
+}
+
+
+table td{
+    border: 2px solid rgb(128, 184, 194);
+}
+#table div h3{
+    background-color: aqua;
+    padding: 2px;
+    border: 2px solid black ;
+}
+#table div table tr th {
+    background-color: orangered;
+    padding: 2px;
+    border: 2px solid black ;
+}
+
+
+code{
+    box-sizing: border-box;
+    background-color: azure;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); ;
+}
+/* #form {
+  width: 98%;
+  border: 2px solid gray;
+  margin: 1%;
+  padding: 20px;
+} */
+#form p{
+  width: 99%;
+}
+/* form {
+            background: #fff;
+            
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 400px;
+        } */
+        /* h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        #form p {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #444;
+        } */
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .radio-group .payment-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        /* .section-title {
+            margin-top: 15px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #555;
+        } */
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            font-size: 1em;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        button:hover{
+           background-color: #ff8533; 
+           transform: scale(1.02);     
+           box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+        }
+
+        #advance_css div ul{
+            border: 2px solid black;
+            height: ;
+            width: 99%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            
+            
+
+        }
+
+        #advance_css div ul li{
+            list-style-type: none;
+            box-sizing: border-box;
+            border: 1px solid black;
+            width: 109px;
+            height: 60px;
+            display: flex;
+            flex-wrap: wrap;
+            margin: 10px;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            
+
+        }
+       /* Basic setup for all list items */
+#advance_css li{
+  list-style: none;
+  margin: 10px 0;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-family: sans-serif;
+  display: inline-block;
+  cursor: pointer;
+  color: black;
+  margin: 10px;
+  
+}
+
+/* 1. Hover effect */
+#hover_me {
+  background: #3498db;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+#hover_me:hover {
+  background: #2ecc71;
+  transform: scale(1.1);
+}
+
+/* 2. Rotating effect */
+#rotating {
+  background: #9b59b6;
+  animation: rotateMe 2s linear infinite;
+}
+@keyframes rotateMe {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 3. Bouncing effect */
+#bouncing {
+  background: #e74c3c;
+  animation: bounceMe 0.8s ease-in-out infinite alternate;
+}
+@keyframes bounceMe {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-15px); }
+}
+
+/* 4. Scaling effect */
+#scale {
+  background: #1abc9c;
+  transition: transform 0.3s ease;
+}
+#scale:hover {
+  transform: scale(1.3);
+}
+
+/* 5. Linear gradient background */
+#linear_gradient {
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+}
+
+/* 6. Radial gradient background */
+#Radial_gradient {
+  background: radial-gradient(circle, #ff9a9e, #fad0c4);
+}
+
+/* 7. Animated gradient */
+#animation_gradient {
+  background: linear-gradient(270deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+  background-size: 800% 800%;
+  animation: gradientShift 8s ease infinite;
+}
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+     
+        /* Common style for all list items */
+#shadow_effects ul li {
+  list-style: none;
+  margin: 18px 0;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-family: sans-serif;
+  display: inline-block;
+  background: white;
+  border: 1px solid #ccc;
+  color: black;
+}
+
+/* 1. Small shadow */
+#small_shadow {
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+  color: black;
+}
+
+/* 2. Medium shadow */
+#medium_shadow {
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+}
+
+/* 3. Large shadow */
+#large_shadow {
+  box-shadow: 8px 8px 16px rgba(0,0,0,0.4);
+}
+
+/* 4. Colored shadow */
+#colored_shadow {
+  box-shadow: 4px 4px 10px rgba(255, 0, 0, 0.5); /* Red shadow */
+}
+
+/* 5. Inset shadow */
+#inset_shadow {
+  box-shadow: inset 4px 4px 8px rgba(0,0,0,0.3);
+}
+
+/* 6. Multiple shadows */
+#multiple_shadow {
+  box-shadow: 3px 3px 6px rgba(0,0,0,0.3),
+              -3px -3px 6px rgba(0,0,255,0.3),
+              0 0 10px rgba(0,255,0,0.4);
+}
+#table {
+    padding: 20px;
+}
+
+.table-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.table-box {
+    flex: 1 1 450px;
+    min-width: 300px;
+    background: #f9f9f9;
+    border: 2px solid gray;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+h2, h3 {
+    margin-top: 0;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #ddd;
+}
+
+code {
+    background: #eee;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Responsive Scroll for Small Screens */
+@media (max-width: 600px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
